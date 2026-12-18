@@ -1,0 +1,53 @@
+-- below are old routes for DANI Project 
+
+    <Routes>
+        {/* Redirects base URL to your company interface */}
+        
+        <Route path="/" element={<DashboardLayout />} >
+
+          {/* Explicit paths */}
+          <Route 
+            path="/companyInterface" 
+            element={<CompanyInterface />} 
+          />
+          <Route 
+            path="/addCategory" 
+            element={<AddCategory />} 
+          />
+          <Route 
+            path="/addSubCategory" 
+            element={<AddSubCategory />} 
+          />
+          <Route 
+            path="/addProduct" 
+            element={<AddProduct />} 
+          />
+          <Route 
+            path="/dashboard" 
+            element={<CompanyDashboard />} 
+          />
+          <Route 
+            path="/" 
+            element={<CompanyDashboard />} 
+          />
+          <Route 
+            path="/DisplayAllCompany" 
+            element={<DisplayAllCompany />} 
+          />
+          <Route 
+            path="/DisplayAllCategory" 
+            element={<DisplayAllCategory />} 
+          />
+          <Route 
+            path="/DisplayAllSubCategory" 
+            element={<DisplayAllSubCategory />} 
+          />
+          {/* <Route path="/addSubCategory" element={<AddSubCategory />} /> */}
+
+          <Route 
+            path="/billing" 
+            element={<Billing />} 
+          />
+
+        </Route>
+      </Routes> 
